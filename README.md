@@ -1,4 +1,3 @@
 # ElectricalEngineeringLinkStudy-
 Links list :
-[Circuit Basic] ( 
-https://benchtwin.com/)
+Circuit Basic = https://benchtwin.com/
